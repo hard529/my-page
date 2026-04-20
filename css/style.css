@@ -1,0 +1,169 @@
+@charset "utf-8";
+
+
+/* all of setting */
+
+body{
+    background-color: #ffffee;
+    margin: 0;
+}
+
+/*コンテナの幅は940px固定、空きは左右均等*/
+.container {
+    max-width: 940px;
+    margin: 0 auto;
+}
+
+/*見出し*/
+h1, h2, h3, h4, h5, h6 {
+    font-weight: normal;
+    font-family: '游ゴシック', 'メイリオ', sans-serif;
+    color: #222;
+    line-height: 1.1;
+
+}
+
+
+h1 {
+    font-size: 34px;
+    text-shadow: 5px 5px 6px #666b70;
+    letter-spacing: 3px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 19px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+/* links text*/
+
+a {
+    text-decoration: none;
+}
+
+/*body text*/
+
+p {
+    line-height: 1.7;
+    margin: 0;
+}
+
+/*pages title */
+
+.lead {
+    color: gray;
+    font-size: 20px;
+    line-height: 1;
+    margin: 0 0 20px;
+}
+
+
+/*ふつうはサイト先頭に固定するらしい*/
+.banner {
+    display: block;
+    width: 100%;
+    max-width: 940px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* image*/
+
+.photo {
+    overflow: auto;
+}
+
+
+.large-image {
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+/* caption*/
+
+.caption {
+    font-size: 12px;
+}
+
+
+/*table*/
+
+table {
+    border: 2px solid #ccc;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid #ccc;
+    padding: 10px;
+}
+
+th{
+    background-color: #ffd700;
+}
+
+.admission {
+    width: 100%;
+}
+
+.price {
+    text-align: center;
+    width: 170px;
+}
+ 
+/*contents*/
+
+#contents01, #contents02 {
+    border-top: 6px dotted #ccc;
+}
+
+
+/*global menu*/
+
+.global-nav {
+    font-size: 18px;
+    width: 940px;
+    background-color: #000;
+}
+
+
+.nav-list {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+.nav-item {
+    display: inline-block;
+    padding: 20px 15px;
+    color: #fff;
+}
+
+
+/*ロゴ画像*/
+
+.logo-image {
+    vertical-align: bottom;
+}
+
+
+/*フッター*/
+footer {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+
+
+

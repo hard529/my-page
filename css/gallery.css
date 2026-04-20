@@ -1,0 +1,68 @@
+@charset "utf-8";
+
+/*ギャラリー*/
+.gallery {
+    width: 95%;
+    margin: 0 auto;
+}
+
+#contents01 {
+
+}
+
+.photobox {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+.photobox div {
+    flex-basis: 260px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 1px 1px 2px #829797;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

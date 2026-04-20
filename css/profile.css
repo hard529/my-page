@@ -1,0 +1,62 @@
+@charset "utf-8";
+
+/*自己紹介*/
+.profile {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.my-image {
+    float: right;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+/*最近のさんぽ*/
+#contents01 {
+    clear: both;
+}
+
+
+table {
+    width: 100%;
+}
+
+.walk-date {
+    width: 120px;
+}
+
+.walk-place {
+    width: 200px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
